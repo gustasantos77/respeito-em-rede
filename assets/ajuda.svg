@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="ajuTitle ajuDesc">
+  <title id="ajuTitle">Ilustração: apoio e canais de ajuda</title>
+  <desc id="ajuDesc">Um coração rosa com um telefone ao redor e pequenos corações flutuando, representando os canais de atendimento e apoio às mulheres.</desc>
+
+  <defs>
+    <linearGradient id="ajuBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f3ff"/>
+      <stop offset="1" stop-color="#fdf2f8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="640" height="400" rx="20" fill="url(#ajuBg)"/>
+  <circle cx="320" cy="196" r="150" fill="#fce7f3"/>
+  <circle cx="92" cy="92" r="46" fill="#ede9fe"/>
+  <circle cx="556" cy="104" r="56" fill="#fbcfe8"/>
+  <circle cx="60" cy="300" r="16" fill="#ddd6fe"/>
+  <circle cx="590" cy="306" r="12" fill="#c4b5fd"/>
+  <ellipse cx="320" cy="354" rx="180" ry="13" fill="#ddd6fe" opacity="0.9"/>
+
+  <!-- Ondas de chamada -->
+  <path d="M212 210 Q196 240 202 274" stroke="#a78bfa" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M184 196 Q164 236 172 282" stroke="#c4b5fd" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M428 210 Q444 240 438 274" stroke="#a78bfa" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M456 196 Q476 236 468 282" stroke="#c4b5fd" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <!-- Coração grande -->
+  <path d="M320 252 C264 212 258 168 288 152 C306 142 318 154 320 158 C322 154 334 142 352 152 C382 168 376 212 320 252 Z" fill="#db2777"/>
+  <path d="M300 168 C292 164 286 168 287 176" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none" opacity="0.55"/>
+
+  <!-- Telefone -->
+  <g transform="rotate(-18 320 300)">
+    <path d="M266 288 Q320 332 374 288" stroke="#4c1d95" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="266" cy="288" r="25" fill="#4c1d95"/>
+    <circle cx="374" cy="288" r="25" fill="#4c1d95"/>
+    <circle cx="266" cy="288" r="10" fill="#7c3aed"/>
+    <circle cx="374" cy="288" r="10" fill="#7c3aed"/>
+  </g>
+
+  <!-- Corações pequenos flutuantes -->
+  <path d="M196 130 C186 122 183 114 189 109 C194 105 198 108 199 111 C200 108 204 105 209 109 C215 114 212 122 202 130 L199 133 Z" fill="#f472b6"/>
+  <path d="M448 138 C440 131 437 124 442 120 C446 117 450 119 451 122 C452 119 456 117 460 120 C465 124 462 131 454 138 L451 141 Z" fill="#f9a8d4"/>
+  <path d="M150 214 C145 209 143 205 146 202 C149 200 151 201 152 203 C153 201 155 200 158 202 C161 205 159 209 154 214 L152 216 Z" fill="#c4b5fd"/>
+  <path d="M492 232 C487 227 485 223 488 220 C491 218 493 219 494 221 C495 219 497 218 500 220 C503 223 501 227 496 232 L494 234 Z" fill="#f472b6"/>
+</svg>

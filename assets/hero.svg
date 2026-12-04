@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Ilustração: mulheres unidas em solidariedade</title>
+  <desc id="heroDesc">Quatro mulheres de tons de pele diferentes, lado a lado, com os braços erguidos em gesto de união e celebração.</desc>
+
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f3ff"/>
+      <stop offset="1" stop-color="#fdf2f8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="640" height="400" rx="20" fill="url(#heroBg)"/>
+  <circle cx="320" cy="215" r="168" fill="#ede9fe" opacity="0.85"/>
+  <circle cx="76" cy="72" r="30" fill="#ddd6fe"/>
+  <circle cx="566" cy="78" r="54" fill="#fce7f3"/>
+  <circle cx="614" cy="164" r="22" fill="#fbcfe8"/>
+  <circle cx="118" cy="146" r="9" fill="#f9a8d4"/>
+  <circle cx="520" cy="150" r="11" fill="#c4b5fd"/>
+  <circle cx="60" cy="300" r="14" fill="#fbcfe8"/>
+  <circle cx="596" cy="300" r="10" fill="#ddd6fe"/>
+  <ellipse cx="320" cy="354" rx="252" ry="15" fill="#ddd6fe" opacity="0.9"/>
+
+  <!-- Mulher 1 (esquerda) — cabelo comprido, vestido magenta -->
+  <g transform="translate(155 0)">
+    <path d="M-30 152 Q-30 114 0 112 Q30 114 30 152 L30 246 Q15 256 0 250 Q-15 256 -30 246 Z" fill="#241531"/>
+    <rect x="-12" y="280" width="11" height="62" rx="5.5" fill="#8d5524"/>
+    <rect x="1" y="280" width="11" height="62" rx="5.5" fill="#8d5524"/>
+    <rect x="-17" y="340" width="19" height="10" rx="5" fill="#3b0764"/>
+    <rect x="-2" y="340" width="19" height="10" rx="5" fill="#3b0764"/>
+    <path d="M-30 286 L-24 196 C-14 184 14 184 24 196 L30 286 C10 297 -10 297 -30 286 Z" fill="#db2777"/>
+    <path d="M-22 202 L-46 158" stroke="#8d5524" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M22 202 L46 158" stroke="#8d5524" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <rect x="-6" y="170" width="12" height="20" rx="6" fill="#8d5524"/>
+    <circle cx="0" cy="150" r="26" fill="#8d5524"/>
+    <path d="M-26 146 A26 26 0 0 1 26 146 Q13 134 0 134 Q-13 134 -26 146 Z" fill="#241531"/>
+    <circle cx="-8" cy="149" r="2.6" fill="#241531"/>
+    <circle cx="8" cy="149" r="2.6" fill="#241531"/>
+    <path d="M-6 160 Q0 166 6 160" stroke="#241531" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Mulher 2 — coque, cabelo castanho, vestido violeta -->
+  <g transform="translate(265 0)">
+    <path d="M-28 150 Q-28 114 0 112 Q28 114 28 150 L28 236 Q14 244 0 238 Q-14 244 -28 236 Z" fill="#4a2c17"/>
+    <circle cx="0" cy="104" r="15" fill="#4a2c17"/>
+    <rect x="-12" y="280" width="11" height="62" rx="5.5" fill="#c68642"/>
+    <rect x="1" y="280" width="11" height="62" rx="5.5" fill="#c68642"/>
+    <rect x="-17" y="340" width="19" height="10" rx="5" fill="#3b0764"/>
+    <rect x="-2" y="340" width="19" height="10" rx="5" fill="#3b0764"/>
+    <path d="M-30 286 L-24 196 C-14 184 14 184 24 196 L30 286 C10 297 -10 297 -30 286 Z" fill="#6d28d9"/>
+    <path d="M-22 202 L-47 166" stroke="#c68642" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M22 202 L46 154" stroke="#c68642" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <rect x="-6" y="170" width="12" height="20" rx="6" fill="#c68642"/>
+    <circle cx="0" cy="150" r="26" fill="#c68642"/>
+    <path d="M-26 146 A26 26 0 0 1 26 146 Q13 134 0 134 Q-13 134 -26 146 Z" fill="#4a2c17"/>
+    <circle cx="-8" cy="149" r="2.6" fill="#2f1a0c"/>
+    <circle cx="8" cy="149" r="2.6" fill="#2f1a0c"/>
+    <path d="M-6 160 Q0 166 6 160" stroke="#2f1a0c" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Mulher 3 — cabelo crespo, vestido violeta claro -->
+  <g transform="translate(375 0)">
+    <circle cx="0" cy="142" r="36" fill="#111827"/>
+    <rect x="-12" y="280" width="11" height="62" rx="5.5" fill="#e0ac69"/>
+    <rect x="1" y="280" width="11" height="62" rx="5.5" fill="#e0ac69"/>
+    <rect x="-17" y="340" width="19" height="10" rx="5" fill="#3b0764"/>
+    <rect x="-2" y="340" width="19" height="10" rx="5" fill="#3b0764"/>
+    <path d="M-30 286 L-24 196 C-14 184 14 184 24 196 L30 286 C10 297 -10 297 -30 286 Z" fill="#7c3aed"/>
+    <path d="M-22 202 L-46 154" stroke="#e0ac69" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M22 202 L47 166" stroke="#e0ac69" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <rect x="-6" y="170" width="12" height="20" rx="6" fill="#e0ac69"/>
+    <circle cx="0" cy="150" r="26" fill="#e0ac69"/>
+    <path d="M-26 146 A26 26 0 0 1 26 146 Q13 133 0 133 Q-13 133 -26 146 Z" fill="#111827"/>
+    <circle cx="-8" cy="149" r="2.6" fill="#1f2937"/>
+    <circle cx="8" cy="149" r="2.6" fill="#1f2937"/>
+    <path d="M-6 160 Q0 166 6 160" stroke="#1f2937" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Mulher 4 (direita) — cabelo curto (bob), vestido rosa -->
+  <g transform="translate(485 0)">
+    <path d="M-31 152 Q-31 112 0 112 Q31 112 31 152 L31 214 Q31 222 23 222 L-23 222 Q-31 222 -31 214 Z" fill="#1f1b2e"/>
+    <rect x="-12" y="280" width="11" height="62" rx="5.5" fill="#f1c27d"/>
+    <rect x="1" y="280" width="11" height="62" rx="5.5" fill="#f1c27d"/>
+    <rect x="-17" y="340" width="19" height="10" rx="5" fill="#3b0764"/>
+    <rect x="-2" y="340" width="19" height="10" rx="5" fill="#3b0764"/>
+    <path d="M-30 286 L-24 196 C-14 184 14 184 24 196 L30 286 C10 297 -10 297 -30 286 Z" fill="#f472b6"/>
+    <path d="M-22 202 L-47 172" stroke="#f1c27d" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M22 202 L47 172" stroke="#f1c27d" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <rect x="-6" y="170" width="12" height="20" rx="6" fill="#f1c27d"/>
+    <circle cx="0" cy="150" r="26" fill="#f1c27d"/>
+    <path d="M-26 146 A26 26 0 0 1 26 146 Q13 134 0 134 Q-13 134 -26 146 Z" fill="#1f1b2e"/>
+    <circle cx="-8" cy="149" r="2.6" fill="#1f1b2e"/>
+    <circle cx="8" cy="149" r="2.6" fill="#1f1b2e"/>
+    <path d="M-6 160 Q0 166 6 160" stroke="#1f1b2e" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

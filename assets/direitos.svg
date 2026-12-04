@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="dirTitle dirDesc">
+  <title id="dirTitle">Ilustração: escudo de proteção dos direitos</title>
+  <desc id="dirDesc">Um escudo roxo com sinal de igualdade, apoiado sobre um livro aberto, representando a proteção legal dos direitos das mulheres.</desc>
+
+  <defs>
+    <linearGradient id="dirBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdf2f8"/>
+      <stop offset="1" stop-color="#f5f3ff"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#4c1d95"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="640" height="400" rx="20" fill="url(#dirBg)"/>
+  <circle cx="110" cy="94" r="58" fill="#fce7f3"/>
+  <circle cx="548" cy="86" r="48" fill="#ede9fe"/>
+  <circle cx="596" cy="200" r="20" fill="#fbcfe8"/>
+  <circle cx="52" cy="238" r="15" fill="#ddd6fe"/>
+  <ellipse cx="320" cy="356" rx="180" ry="13" fill="#ddd6fe" opacity="0.9"/>
+
+  <!-- Brilhos -->
+  <path d="M170 148 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z" fill="#f472b6"/>
+  <path d="M478 132 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 Z" fill="#a78bfa"/>
+  <path d="M456 258 l3.5 8 8 3.5 -8 3.5 -3.5 8 -3.5 -8 -8 -3.5 8 -3.5 Z" fill="#f9a8d4"/>
+  <circle cx="196" cy="252" r="7" fill="#c4b5fd"/>
+  <circle cx="492" cy="300" r="8" fill="#f9a8d4"/>
+
+  <!-- Livro aberto -->
+  <g>
+    <path d="M232 318 Q276 300 316 316 L316 358 Q276 342 232 358 Z" fill="#ffffff" stroke="#ddd6fe" stroke-width="2.5"/>
+    <path d="M408 318 Q364 300 324 316 L324 358 Q364 342 408 358 Z" fill="#fdf2f8" stroke="#fbcfe8" stroke-width="2.5"/>
+    <path d="M320 317 L320 357" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+    <path d="M248 330 Q276 320 304 330" stroke="#e9d5ff" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M336 330 Q364 320 392 330" stroke="#fbcfe8" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M248 342 Q276 332 304 342" stroke="#e9d5ff" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M336 342 Q364 332 392 342" stroke="#fbcfe8" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Escudo -->
+  <g>
+    <path d="M320 62 L416 96 L416 188 Q416 264 320 306 Q224 264 224 188 L224 96 Z" fill="url(#shieldGrad)"/>
+    <path d="M320 84 L398 112 L398 186 Q398 248 320 284 Q242 248 242 186 L242 112 Z" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.45"/>
+    <rect x="276" y="152" width="88" height="15" rx="7.5" fill="#ffffff"/>
+    <rect x="276" y="182" width="88" height="15" rx="7.5" fill="#ffffff"/>
+    <circle cx="320" cy="122" r="9" fill="#f9a8d4"/>
+  </g>
+</svg>
