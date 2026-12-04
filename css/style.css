@@ -1323,7 +1323,75 @@ td strong {
   padding-bottom: 0;
 }
 
-/* ---------- 20. Responsividade ---------- */
+/* ---------- 20. Painel de discagem (desktop) ----------
+   Em celular o link tel: abre o discador nativo.
+   No computador, onde não há discador, este painel
+   mostra o número e permite copiá-lo. Criado via JS. */
+.tel-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(46, 16, 101, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 300;
+}
+
+.tel-overlay[hidden] {
+  display: none;
+}
+
+.tel-painel {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border-top: 5px solid var(--magenta-600);
+  padding: 2rem 1.75rem;
+  max-width: 23rem;
+  width: 100%;
+  text-align: center;
+}
+
+.tel-servico {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--magenta-600);
+  margin-bottom: 0.6rem;
+}
+
+.tel-numero {
+  display: block;
+  font-family: var(--font-title);
+  font-size: 3.4rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--violet-800);
+  margin-bottom: 0.85rem;
+}
+
+.tel-aviso {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0 0 1.4rem;
+}
+
+.tel-acoes {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+body.painel-tel-aberto {
+  overflow: hidden;
+}
+
+/* ---------- 21. Responsividade ---------- */
 @media (max-width: 960px) {
   .hero-inner,
   .page-hero-inner {
@@ -1466,7 +1534,7 @@ td strong {
   }
 }
 
-/* ---------- 20. Movimento reduzido ---------- */
+/* ---------- 22. Movimento reduzido ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1481,13 +1549,14 @@ td strong {
   }
 }
 
-/* ---------- 21. Impressão ---------- */
+/* ---------- 23. Impressão ---------- */
 @media print {
   .site-header,
   .nav-toggle,
   .hero-actions,
   .cta-band,
-  .site-footer {
+  .site-footer,
+  .tel-overlay {
     display: none !important;
   }
 
