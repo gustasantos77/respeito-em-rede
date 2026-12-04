@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Segurança: sem requisições a terceiros, sem inline, sem frames -->
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; frame-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
   <title>Direitos das mulheres — Respeito em Rede</title>
   <meta name="description" content="Direitos das mulheres na legislação brasileira: Lei Maria da Penha, medidas protetivas, feminicídio, igualdade salarial e políticas públicas de proteção.">
   <meta name="theme-color" content="#6d28d9">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -104,7 +105,7 @@
           <h3>As formas de violência previstas em lei</h3>
           <p>O artigo 7º da lei reconhece <strong>seis formas</strong> de violência contra a mulher:</p>
 
-          <div class="card-grid card-grid-3" style="margin: 1.6rem 0;">
+          <div class="card-grid card-grid-3 grid-spaced">
             <article class="card">
               <h3>Violência física</h3>
               <p>Qualquer conduta que ofenda a integridade ou a saúde corporal, como empurrões, agressões e restrição de liberdade.</p>
@@ -155,7 +156,7 @@
           <h2>Outras leis importantes</h2>
           <p>Ao lado da Lei Maria da Penha, o Brasil conta com outras normas que protegem e promovem a igualdade:</p>
 
-          <div class="card-grid card-grid-2" style="margin: 1.6rem 0;">
+          <div class="card-grid card-grid-2 grid-spaced">
             <article class="card">
               <span class="icon-badge pink" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/></svg>

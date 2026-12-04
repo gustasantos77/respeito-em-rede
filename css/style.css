@@ -1292,7 +1292,38 @@ td strong {
   color: inherit;
 }
 
-/* ---------- 19. Responsividade ---------- */
+/* ---------- 19. Utilitários de espaçamento ---------- */
+/* Substituem os antigos atributos style inline, permitindo
+   uma Content-Security-Policy estrita (style-src 'self'). */
+.mt-xs {
+  margin-top: 0.5rem;
+}
+
+.mt-sm {
+  margin-top: 1.4rem;
+}
+
+.mt-md {
+  margin-top: 1.75rem;
+}
+
+.mt-lg {
+  margin-top: 2rem;
+}
+
+.grid-spaced {
+  margin: 1.6rem 0;
+}
+
+.section-flush-top {
+  padding-top: 0;
+}
+
+.section-flush-bottom {
+  padding-bottom: 0;
+}
+
+/* ---------- 20. Responsividade ---------- */
 @media (max-width: 960px) {
   .hero-inner,
   .page-hero-inner {

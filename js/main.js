@@ -5,6 +5,23 @@
 (function () {
   "use strict";
 
+  // Proteção contra enquadramento malicioso (clickjacking).
+  // O GitHub Pages não permite enviar X-Frame-Options, então usamos
+  // um frame-buster: se a página estiver dentro de um iframe, ela
+  // força a navegação do topo para fora do quadro.
+  try {
+    if (window.top !== window.self) {
+      window.top.location.replace(window.self.location.href);
+    }
+  } catch (err) {
+    // Referência cross-origin: tenta navegar direto pelo construtor.
+    try {
+      window.top.location = window.self.location;
+    } catch (err2) {
+      /* sem ação possível — a página continua segura, apenas emoldurada */
+    }
+  }
+
   var toggle = document.querySelector(".nav-toggle");
   var menu = document.getElementById("menu-principal");
 
