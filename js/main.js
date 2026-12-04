@@ -70,6 +70,126 @@
   }
 
   /* =========================================================
+     Formulário de recados
+     Validação no navegador + envio via AJAX para o FormSubmit.
+     O visitante não sai da página; o retorno aparece em
+     aria-live. Sem JavaScript, o form faz POST tradicional
+     (é para isso que a action aponta).
+     ========================================================= */
+  var formRecado = document.getElementById("form-recado");
+
+  if (formRecado && window.fetch) {
+    var campoTexto = document.getElementById("recado-texto");
+    var campoNome = document.getElementById("recado-nome");
+    var campoHp = document.getElementById("recado-hp");
+    var statusEl = document.getElementById("form-status");
+    var btnEnviar = formRecado.querySelector('button[type="submit"]');
+    var origem = formRecado.getAttribute("action") || "";
+
+    function mostrarStatus(tipo, texto) {
+      statusEl.hidden = false;
+      statusEl.className = "form-status " + tipo;
+      statusEl.textContent = texto;
+    }
+
+    formRecado.addEventListener("submit", function (event) {
+      // Evita o POST tradicional quando há JS: o envio é via
+      // AJAX, para o visitante não ser levado para fora do site.
+      event.preventDefault();
+
+      // Robôs preenchem o campo oculto — descarta em silêncio
+      if (campoHp && campoHp.value.trim() !== "") {
+        return;
+      }
+
+      var texto = campoTexto.value.trim();
+      var nome = campoNome.value.trim();
+
+      campoTexto.removeAttribute("aria-invalid");
+      campoNome.removeAttribute("aria-invalid");
+
+      if (texto.length < 10) {
+        campoTexto.setAttribute("aria-invalid", "true");
+        mostrarStatus("erro", "Escreva um recado com pelo menos 10 caracteres antes de enviar.");
+        campoTexto.focus();
+        return;
+      }
+
+      if (nome.length > 40) {
+        campoNome.setAttribute("aria-invalid", "true");
+        mostrarStatus("erro", "O nome pode ter no máximo 40 caracteres.");
+        campoNome.focus();
+        return;
+      }
+
+      if (!origem) {
+        mostrarStatus("erro", "Não foi possível enviar agora. Tente novamente em instantes.");
+        return;
+      }
+
+      if (btnEnviar) {
+        btnEnviar.disabled = true;
+        btnEnviar.textContent = "Enviando…";
+      }
+
+      var dados = new URLSearchParams();
+      dados.append("_subject", "Novo recado no site Respeito em Rede");
+      dados.append("_captcha", "false");
+      dados.append("_honey", "");
+      dados.append("nome", nome || "anônimo");
+      dados.append("mensagem", texto);
+
+      fetch(origem, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/x-www-form-urlencoded",
+          Accept: "application/json"
+        },
+        body: dados.toString()
+      })
+        .then(function (resposta) {
+          if (!resposta.ok) {
+            throw new Error("HTTP " + resposta.status);
+          }
+          return resposta.json();
+        })
+        .then(function (json) {
+          // O FormSubmit devolve success: "true" ou "false"
+          if (json && (json.success === "true" || json.success === true)) {
+            mostrarStatus(
+              "ok",
+              "Recado enviado! Ele será lido e publicado no mural após aprovação. Obrigado por participar."
+            );
+            formRecado.reset();
+          } else {
+            var motivo = (json && json.message) || "Não foi possível enviar.";
+            mostrarStatus("erro", "Falha no envio: " + motivo);
+          }
+        })
+        .catch(function () {
+          mostrarStatus(
+            "erro",
+            "Falha no envio. Verifique sua conexão e tente novamente."
+          );
+        })
+        .then(function () {
+          if (btnEnviar) {
+            btnEnviar.disabled = false;
+            btnEnviar.textContent = "Enviar recado";
+          }
+        });
+    });
+
+    // Remove o aviso de erro assim que a pessoa volta a digitar
+    campoTexto.addEventListener("input", function () {
+      campoTexto.removeAttribute("aria-invalid");
+      if (statusEl && !statusEl.hidden && statusEl.classList.contains("erro")) {
+        statusEl.hidden = true;
+      }
+    });
+  }
+
+  /* =========================================================
      Números de telefone (links tel:)
      Em celular o navegador abre o discador nativo.
      No computador não há discador — por isso abrimos um

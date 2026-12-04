@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Segurança: sem requisições a terceiros, sem inline, sem frames -->
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://formsubmit.co; form-action https://formsubmit.co; frame-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
+  <title>Recados — Respeito em Rede</title>
+  <meta name="description" content="Mural de recados anônimos: vivências, opiniões e palavras de apoio. Sem cadastro, sem login e sem coleta de dados.">
+  <meta name="theme-color" content="#6d28d9">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===== Cabeçalho ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Respeito em Rede — página inicial">
+        <svg class="brand-mark" viewBox="0 0 32 44" aria-hidden="true" focusable="false">
+          <circle cx="16" cy="15" r="12.6" fill="none" stroke="currentColor" stroke-width="3.4"/>
+          <rect x="9.4" y="11.3" width="13.2" height="3.3" rx="1.65" fill="currentColor"/>
+          <rect x="9.4" y="17.4" width="13.2" height="3.3" rx="1.65" fill="currentColor"/>
+          <path d="M16 27.6 V42" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+          <path d="M9.4 35.6 H22.6" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">Respeito <span class="accent">em Rede</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-menu" id="menu-principal">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="igualdade-genero.html">Igualdade de gênero</a></li>
+          <li><a href="direitos-mulheres.html">Direitos das mulheres</a></li>
+          <li><a href="onde-buscar-ajuda.html">Onde buscar ajuda</a></li>
+          <li><a href="recados.html" aria-current="page">Recados</a></li>
+          <li><a class="nav-cta" href="onde-buscar-ajuda.html">Ligue 180</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ===== Cabeçalho da página ===== -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <div>
+          <ol class="breadcrumb" aria-label="Você está em">
+            <li><a href="index.html">Início</a></li>
+            <li>Recados</li>
+          </ol>
+          <span class="eyebrow">Espaço de participação</span>
+          <h1>Mural de recados</h1>
+          <p class="lead">Vivências, opiniões e palavras de apoio escritas por quem visita o site. Sem cadastro, sem login e sem nome obrigatório.</p>
+        </div>
+        <div class="page-hero-figure">
+          <img src="assets/hero.svg" alt="Ilustração de mulheres de mãos dadas, representando apoio e solidariedade." width="640" height="400">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Como funciona ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Como funciona</span>
+          <h2>Um espaço moderado e seguro</h2>
+        </div>
+
+        <ol class="steps">
+          <li>
+            <h3>Você escreve</h3>
+            <p>Conte uma vivência, dê sua opinião ou mande uma palavra de apoio. O nome é opcional — pode escrever apenas "anônimo".</p>
+          </li>
+          <li>
+            <h3>A mensagem é recebida com sigilo</h3>
+            <p>O texto chega apenas para a equipe do projeto. Nada é publicado automaticamente e nenhum dado pessoal é exibido no site.</p>
+          </li>
+          <li>
+            <h3>A equipe publica no mural</h3>
+            <p>Depois da leitura e da aprovação, o recado aparece aqui para toda a comunidade. Mensagens com conteúdo ofensivo ou dados pessoais não são publicadas.</p>
+          </li>
+        </ol>
+
+        <div class="alert alert-info mt-lg">
+          <p><strong>Este mural não é um canal de emergência.</strong> Se você está em risco imediato, ligue <strong>190</strong> ou acesse a página <a href="onde-buscar-ajuda.html">Onde buscar ajuda</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Formulário ===== -->
+    <section class="section section-flush-top">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <span class="eyebrow">Participe</span>
+          <h2>Deixe seu recado</h2>
+        </div>
+
+        <form class="form-card" id="form-recado" action="https://formsubmit.co/gustavodossantoa7@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Novo recado no site Respeito em Rede">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+
+          <div class="field">
+            <label for="recado-nome">Como quer aparecer <span class="optional">(opcional)</span></label>
+            <input type="text" id="recado-nome" name="nome" maxlength="40" autocomplete="off" placeholder="Seu nome, apelido ou deixe em branco">
+          </div>
+
+          <div class="field">
+            <label for="recado-texto">Seu recado <span class="required">(obrigatório)</span></label>
+            <textarea id="recado-texto" name="mensagem" rows="6" maxlength="800" required placeholder="Escreva aqui sua vivência, opinião ou palavra de apoio…"></textarea>
+            <p class="field-hint">Máximo de 800 caracteres. Não escreva dados pessoais (endereço, telefone, CPF).</p>
+          </div>
+
+          <!-- Proteção antispam: campo invisível para humanos -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="recado-hp">Não preencha</label>
+            <input type="text" id="recado-hp" name="_honey" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Enviar recado</button>
+            <p class="form-note">Ao enviar, você concorda que a equipe leia e publique o texto neste mural.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Mural ===== -->
+    <section class="section section-flush-top">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Mural</span>
+          <h2>Recados de quem passou por aqui</h2>
+        </div>
+
+        <!--
+          ATENÇÃO (para a equipe): os recados abaixo são EXEMPLOS de layout.
+          Antes de publicar o site, substitua pelos textos reais aprovados
+          ou remova esta lista inteira para mostrar o estado vazio.
+        -->
+        <div class="mural">
+          <article class="recado">
+            <header class="recado-topo">
+              <span class="recado-autor">Mariana, 24 anos</span>
+              <span class="badge-exemplo">exemplo</span>
+            </header>
+            <p class="recado-texto">Descobri que o assédio no trabalho era crime só depois de ler aqui. Denunciei na empresa e fui ouvida. Se eu tivesse sabido antes, teria poupado dois anos de silêncio.</p>
+          </article>
+
+          <article class="recado">
+            <header class="recado-topo">
+              <span class="recado-autor">anônimo</span>
+              <span class="badge-exemplo">exemplo</span>
+            </header>
+            <p class="recado-texto">Para quem está lendo isso pensando que "é só uma briga de casal": não é. Procurei o Ligue 180 de madrugada e fui atendida com paciência. Falar em voz alta foi o primeiro passo.</p>
+          </article>
+
+          <article class="recado">
+            <header class="recado-topo">
+              <span class="recado-autor">Professor João</span>
+              <span class="badge-exemplo">exemplo</span>
+            </header>
+            <p class="recado-texto">Levei a turma do 9º ano a ler a página sobre igualdade de gênero. As discussões foram as melhores do ano. Educação muda cabeça antes de mudar lei.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Faixa final ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2>Seu relato pode ajudar alguém</h2>
+            <p>Palavras de apoio fazem diferença para quem está passando por uma situação difícil agora.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="#form-recado">Escrever meu recado</a>
+            <a class="btn btn-ghost-light" href="onde-buscar-ajuda.html">Onde buscar ajuda</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Rodapé ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <svg class="brand-mark" viewBox="0 0 32 44" aria-hidden="true" focusable="false">
+              <circle cx="16" cy="15" r="12.6" fill="none" stroke="currentColor" stroke-width="3.4"/>
+              <rect x="9.4" y="11.3" width="13.2" height="3.3" rx="1.65" fill="currentColor"/>
+              <rect x="9.4" y="17.4" width="13.2" height="3.3" rx="1.65" fill="currentColor"/>
+              <path d="M16 27.6 V42" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+              <path d="M9.4 35.6 H22.6" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-name">Respeito <span class="accent">em Rede</span></span>
+          </a>
+          <p>Informação e educação para uma sociedade mais igualitária. Site educativo gratuito, sem cadastro e sem login.</p>
+          <div class="footer-emergency">
+            <p><strong>Emergência: ligue 190.</strong><br>Violência contra a mulher: <strong>Ligue 180</strong> — 24 horas, gratuito e sigiloso.</p>
+          </div>
+        </div>
+
+        <div>
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="igualdade-genero.html">Igualdade de gênero</a></li>
+            <li><a href="direitos-mulheres.html">Direitos das mulheres</a></li>
+            <li><a href="onde-buscar-ajuda.html">Onde buscar ajuda</a></li>
+            <li><a href="recados.html">Recados</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Fontes oficiais</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.gov.br/mulheres/pt-br" target="_blank" rel="noopener noreferrer">Ministério das Mulheres</a></li>
+            <li><a href="https://www.gov.br/mulheres/pt-br/canais_atendimento/ligue-180" target="_blank" rel="noopener noreferrer">Ligue 180 — Central de Atendimento à Mulher</a></li>
+            <li><a href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm" target="_blank" rel="noopener noreferrer">Lei Maria da Penha (Lei nº 11.340/2006)</a></li>
+            <li><a href="https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao.htm" target="_blank" rel="noopener noreferrer">Constituição Federal</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="ano-atual">2026</span> Respeito em Rede — Projeto de extensão · Conteúdo informativo e educativo.</p>
+        <p>Sem cadastro · Sem login · Sem coleta de dados pessoais</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
