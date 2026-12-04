@@ -149,6 +149,13 @@
       })
         .then(function (resposta) {
           if (!resposta.ok) {
+            // Erro do servidor do FormSubmit (500 etc.) — não é
+            // problema de conexão do visitante.
+            mostrarStatus(
+              "erro",
+              "O serviço de envio está instável neste momento. " +
+                "Aguarde alguns segundos e tente novamente."
+            );
             throw new Error("HTTP " + resposta.status);
           }
           return resposta.json();
@@ -163,10 +170,14 @@
             formRecado.reset();
           } else {
             var motivo = (json && json.message) || "Não foi possível enviar.";
-            mostrarStatus("erro", "Falha no envio: " + motivo);
+            mostrarStatus("erro", "Não foi possível enviar: " + motivo);
           }
         })
-        .catch(function () {
+        .catch(function (erro) {
+          // Erro de rede de verdade (sem internet, DNS, bloqueio)
+          if (erro && erro.message && erro.message.indexOf("HTTP ") === 0) {
+            return; // já mostrado no bloco acima
+          }
           mostrarStatus(
             "erro",
             "Falha no envio. Verifique sua conexão e tente novamente."
