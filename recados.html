@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Segurança: sem requisições a terceiros, sem inline, sem frames -->
   <meta name="referrer" content="origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://formsubmit.co; form-action https://formsubmit.co; frame-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; frame-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests">
   <title>Recados — Respeito em Rede</title>
   <meta name="description" content="Mural de recados anônimos: vivências, opiniões e palavras de apoio. Sem cadastro, sem login e sem coleta de dados.">
   <meta name="theme-color" content="#6d28d9">
@@ -40,7 +40,6 @@
           <li><a href="igualdade-genero.html">Igualdade de gênero</a></li>
           <li><a href="direitos-mulheres.html">Direitos das mulheres</a></li>
           <li><a href="onde-buscar-ajuda.html">Onde buscar ajuda</a></li>
-          <li><a href="recados.html" aria-current="page">Recados</a></li>
           <li><a class="nav-cta" href="onde-buscar-ajuda.html">Ligue 180</a></li>
         </ul>
       </nav>
@@ -66,72 +65,21 @@
       </div>
     </section>
 
-    <!-- ===== Como funciona ===== -->
+    <!-- ===== Aviso de indisponibilidade ===== -->
     <section class="section">
-      <div class="container">
+      <div class="container container-narrow">
         <div class="section-header">
-          <span class="eyebrow">Como funciona</span>
-          <h2>Um espaço moderado e seguro</h2>
+          <span class="eyebrow">Participe</span>
+          <h2>Formulário temporariamente indisponível</h2>
         </div>
 
-        <ol class="steps">
-          <li>
-            <h3>Você escreve</h3>
-            <p>Conte uma vivência, dê sua opinião ou mande uma palavra de apoio. O nome é opcional — pode escrever apenas "anônimo".</p>
-          </li>
-          <li>
-            <h3>A mensagem é recebida com sigilo</h3>
-            <p>O texto chega apenas para a equipe do projeto. Nada é publicado automaticamente e nenhum dado pessoal é exibido no site.</p>
-          </li>
-          <li>
-            <h3>A equipe publica no mural</h3>
-            <p>Depois da leitura e da aprovação, o recado aparece aqui para toda a comunidade. Mensagens com conteúdo ofensivo ou dados pessoais não são publicadas.</p>
-          </li>
-        </ol>
+        <div class="alert alert-info">
+          <p>O envio de recados está desativado temporariamente por problemas no serviço de e-mail. Enquanto isso, você pode buscar orientação e canais de atendimento na página <a href="onde-buscar-ajuda.html">Onde buscar ajuda</a>.</p>
+        </div>
 
         <div class="alert alert-info mt-lg">
           <p><strong>Este mural não é um canal de emergência.</strong> Se você está em risco imediato, ligue <strong>190</strong> ou acesse a página <a href="onde-buscar-ajuda.html">Onde buscar ajuda</a>.</p>
         </div>
-      </div>
-    </section>
-
-    <!-- ===== Formulário ===== -->
-    <section class="section section-flush-top">
-      <div class="container container-narrow">
-        <div class="section-header">
-          <span class="eyebrow">Participe</span>
-          <h2>Deixe seu recado</h2>
-        </div>
-
-        <form class="form-card" id="form-recado" action="https://formsubmit.co/gustavodossantoa7@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="Novo recado no site Respeito em Rede">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_template" value="table">
-
-          <div class="field">
-            <label for="recado-nome">Como quer aparecer <span class="optional">(opcional)</span></label>
-            <input type="text" id="recado-nome" name="nome" maxlength="40" autocomplete="off" placeholder="Seu nome, apelido ou deixe em branco">
-          </div>
-
-          <div class="field">
-            <label for="recado-texto">Seu recado <span class="required">(obrigatório)</span></label>
-            <textarea id="recado-texto" name="mensagem" rows="6" maxlength="800" required placeholder="Escreva aqui sua vivência, opinião ou palavra de apoio…"></textarea>
-            <p class="field-hint">Máximo de 800 caracteres. Não escreva dados pessoais (endereço, telefone, CPF).</p>
-          </div>
-
-          <!-- Proteção antispam: campo invisível para humanos -->
-          <div class="hp-field" aria-hidden="true">
-            <label for="recado-hp">Não preencha</label>
-            <input type="text" id="recado-hp" name="_honey" tabindex="-1" autocomplete="off">
-          </div>
-
-          <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
-
-          <div class="form-actions">
-            <button class="btn btn-primary" type="submit">Enviar recado</button>
-            <p class="form-note">Ao enviar, você concorda que a equipe leia e publique o texto neste mural.</p>
-          </div>
-        </form>
       </div>
     </section>
 
@@ -181,12 +129,11 @@
       <div class="container">
         <div class="cta-band">
           <div>
-            <h2>Seu relato pode ajudar alguém</h2>
-            <p>Palavras de apoio fazem diferença para quem está passando por uma situação difícil agora.</p>
+            <h2>Precisa de ajuda agora?</h2>
+            <p>Canais de atendimento e números de emergência estão reunidos em uma página só.</p>
           </div>
           <div class="cta-actions">
-            <a class="btn btn-light" href="#form-recado">Escrever meu recado</a>
-            <a class="btn btn-ghost-light" href="onde-buscar-ajuda.html">Onde buscar ajuda</a>
+            <a class="btn btn-light" href="onde-buscar-ajuda.html">Onde buscar ajuda</a>
           </div>
         </div>
       </div>
@@ -221,7 +168,6 @@
             <li><a href="igualdade-genero.html">Igualdade de gênero</a></li>
             <li><a href="direitos-mulheres.html">Direitos das mulheres</a></li>
             <li><a href="onde-buscar-ajuda.html">Onde buscar ajuda</a></li>
-            <li><a href="recados.html">Recados</a></li>
           </ul>
         </div>
 

@@ -192,7 +192,9 @@ form-action https://formsubmit.co
 
 As outras 4 páginas continuam com `connect-src 'none'; form-action 'none'`.
 
-### 4.3 ⚠️ Status da ativação — PENDENTE
+### 4.3 ⚠️ Status da ativação — FORMULÁRIO DESATIVADO (07/12/2026)
+
+> **Atualização:** o FormSubmit passou a responder **HTTP 521** (servidor fora do ar) e o e-mail de ativação nunca chegou. Por decisão do usuário, o **formulário foi desativado do site** em 07/12/2026: links "Recados" removidos dos menus das 5 páginas e o formulário substituído por aviso de indisponibilidade. O `js/main.js` e o código do formulário permanecem no repositório, prontos para reativação quando o serviço voltar (será preciso reenviar a ativação e restaurar os links).
 
 O FormSubmit trava o endereço até confirmação por e-mail.
 
@@ -330,7 +332,7 @@ Não é possível verificar daqui se algum alerta foi gerado — esse painel é 
 
 | # | Pendência | Prioridade | Quando |
 |---|---|---|---|
-| 1 | **Clicar no link de ativação** do FormSubmit no `gustavodossantoa7@gmail.com` (ver spam) | 🔴 Alta — sem isso o form não funciona | Assim possível |
+| 1 | **Reativar o formulário de recados**: quando o FormSubmit voltar (estava 521), reenviar o e-mail de ativação, clicar no link no `gustavodossantoa7@gmail.com` e restaurar os links/menus removidos em 07/12/2026 | 🔴 Alta — formulário está desativado no site | Quando o serviço voltar |
 | 2 | Testar o formulário no site publicado (`recados.html`) após ativar | 🔴 Alta | Após nº 1 |
 | 3 | Se der erro de origem (HTTP 500), investigar aceitação do GitHub Pages pelo FormSubmit | 🟡 Média | Após nº 2 |
 | 4 | Trocar os **3 recados de exemplo** do mural por reais (ou remover) | 🟡 Média | Antes de divulgar |
